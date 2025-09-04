@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+  >
+  <meta
+    http-equiv="X-UA-Compatible"
+    content="ie=edge"
+  >
+
+  <link rel="stylesheet" href="../styles/main.css" >
+  <link rel="stylesheet" href="../styles/fonts.css" >
+  <link rel="stylesheet" href="../styles/general.css" >
+
+  <link rel="stylesheet" href="../styles/header.css" >
+  <link rel="stylesheet" href="../styles/banner.css" >
+  <link rel="stylesheet" href="../styles/category.css" >
+  <link rel="stylesheet" href="../styles/trending-news.css" >
+  <link rel="stylesheet" href="../styles/specific.css" >
+  <link rel="stylesheet" href="../styles/other.css" >
+  <link rel="stylesheet" href="../styles/sports.css" >
+  <link rel="stylesheet" href="../styles/footer.css" >
+
+  <title>Sport News</title>
+</head>
+<body>
+  <header class="header">
+    <a
+      href="/"
+      class="header__link"
+    >
+      <p class="header__title">Sport News</p>
+    </a>
+    <nav class="header__nav">
+      <ul class="header__nav-list">
+        <li class="header__nav-item">
+          <a class="header__nav-link is_page_active" href="/">Home</a>
+        </li>
+        <li class="header__nav-item">
+          <a class="header__nav-link" href="/">Category</a>
+        </li>
+        <li class="header__nav-item">
+          <a class="header__nav-link" href="/">Trending News</a>
+        </li>
+        <li class="header__nav-item">
+          <a class="header__nav-link" href="/">Recent News</a>
+        </li>
+        <li class="header__nav-item">
+          <a class="header__nav-link" href="/">Clubs Ranking</a>
+        </li>
+        <li class="header__nav-item">
+          <a class="header__nav-link" href="/">Sports Article</a>
+        </li>
+      </ul>
+    </nav>
+    <button
+      class="header__search-btn"
+      type="button"
+    >
+      Search
+    </button>
+  </header>
+
+  <main class="main">
+    <section class="banner">
+      <div class="banner__new">
+        <div class="banner__new-wrapper">
+          <img
+            class="banner__img-ball"
+            src="../assets/objects/basketball_ball.png"
+            alt="Basketball ball"
+            width="720"
+            height="500"
+            loading="lazy"
+          />
+          <p class="banner__title gradient">Top<br> scorer to the final match</p>
+          <img
+            class=" banner__img-player"
+            src="../assets/objects/basketball-player-1x.png"
+            srcset="
+                ../assets/objects/basketball-player-1x.png 1x,
+                ../assets/objects/basketball-player-2x.png 2x,
+                ../assets/objects/basketball-player-4x.png 4x
+              "
+            alt="Man jumping with a ball"
+            width="720"
+            height="580"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="banner__info">
+          <p class="banner__info-text">The EuroLeague Finals Top Scorer is the individual award for the player that gained the highest points in the EuroLeague Finals</p>
+          <a
+            href="/"
+            class="banner__link"
+          >
+            Continue reading
+          </a>
+        </div>
+      </div>
+
+      <div class="today">
+        <a
+          class="today__link button"
+          href="/">
+          <h2 class="today__title">Today</h2>
+        </a>
+        <div class="today__card">
+          <div class="today__card-overlay">
+            <img
+              class="today__card-img"
+              src="../assets/thumbnails/ethiopian_runners-2x.jpg"
+              srcset="
+                  ../assets/thumbnails/ethiopian_runners-2x.jpg 2x,
+                  ../assets/thumbnails/ethiopian_runners-4x.jpg 4x
+                "
+              alt=""
+              width="270"
+              height="230"
+              loading="lazy"
+            />
+          </div>
+          <div class="today__container">
+            <div class="article__info">
+              <p class="article__author">Race98</p>
+              <p class="article__date">&nbsp;&#x2013;&nbsp;
+                <time datetime="2025-07-18">18 June 2025</time>
+              </p>
+            </div>
+            <a
+              class="today__card-link"
+              href="/"
+            >
+              <p class="today__card-title">Ethiopian runners took the top four spots.</p>
+            </a>
+          </div>
+        </div>
+        <div class="today__card">
+          <div class="today__card-overlay">
+            <img
+              class="today__card-img"
+              src="../assets/thumbnails/indycar_detroit2.jpg"
+              alt=""
+              width="270"
+              height="230"
+              loading="lazy"
+            />
+          </div>
+          <div class="today__container">
+            <div class="article__info">
+              <p class="article__author">INDYCAR</p>
+              <p class="article__date">&nbsp;&#x2013;&nbsp;
+                <time datetime="2025-07-18">18 June 2025</time>
+              </p>
+            </div>
+            <a
+              class="today__card-link"
+              href="/"
+            >
+              <p class="today__card-title">IndyCar Detroit: Dixon quickest in second practice</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="category">
+        <h2 class="title visually-hidden">Category</h2>
+        <ul class="category__list">
+          <li class="category__list-item first__item">
+            <a class="category__link" href="/">
+              <div class="category__card">
+                <p class="category__title gradient">Football</p>
+                <img
+                  class="category__img"
+                  src="../assets/category/football-1x.jpg"
+                  srcset="
+                  ../assets/category/football-1x.jpg 1x,
+                  ../assets/category/football-2x.jpg 2x,
+                  ../assets/category/football-4x.jpg 4x
+                "
+                  alt="Football"
+                  width="270"
+                  height="290"
+                  loading="lazy"
+                />
+              </div>
+            </a>
+          </li>
+          <li class="category__list-item">
+            <a class="category__link" href="/">
+              <div class="category__card">
+                <p class="category__title gradient">Basket<br>ball</p>
+                <img
+                  class="category__img"
+                  src="../assets/category/basketball-1x.jpg"
+                  srcset="
+                  ../assets/category/basketball-1x.jpg 1x,
+                  ../assets/category/basketball-2x.jpg 2x,
+                  ../assets/category/basketball-4x.jpg 4x
+                "
+                  alt="Basketball"
+                  width="270"
+                  height="290"
+                  loading="lazy"
+                />
+              </div>
+            </a>
+          </li>
+          <li class="category__list-item">
+            <a class="category__link" href="/">
+              <div class="category__card">
+                <p class="category__title gradient">Car<br>sport</p>
+                <img
+                  class="category__img"
+                  src="../assets/category/car_sport-1x.jpg"
+                  srcset="
+                  ../assets/category/car_sport-1x.jpg 1x,
+                  ../assets/category/car_sport-2x.jpg 2x,
+                  ../assets/category/car_sport-4x.jpg 4x
+                "
+                  alt="Car sport"
+                  width="270"
+                  height="290"
+                  loading="lazy"
+                />
+              </div>
+            </a>
+          </li>
+          <li class="category__list-item">
+            <a class="category__link" href="/">
+              <div class="category__card">
+                <p class="category__title gradient">Table<br>tenis</p>
+                <div class="category__img-overlay">
+                  <img
+                    class="category__img"
+                    src="../assets/category/tennis-1x.jpg"
+                    srcset="
+                      ../assets/category/tennis-1x.jpg 1x,
+                      ../assets/category/tennis-2x.jpg 2x,
+                      ../assets/category/tennis-4x.jpg 4x
+                    "
+                    alt="Table tenis"
+                    width="270"
+                    height="290"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </a>
+          </li>
+        </ul>
+    </section>
+
+
+    <section class="trending-news">
+      <div class="trending-news__wrapper">
+        <h2 class="title visually-hidden">Trending News</h2>
+        <div class="trending__section">
+          <p class="title">Trending News</p>
+          <ul class="trending__list">
+            <li class="trending__list-item">
+              <img
+                class="trending__thumbnail"
+                src="../assets/trending_news/race_horse_1x.jpg"
+                srcset="
+                ../assets/trending_news/race_horse_1x.jpg 1x,
+                ../assets/trending_news/race_horse_2x.jpg 2x
+                "
+                alt="Horse riding"
+                width="230"
+                height="150"
+                loading="lazy"
+              />
+              <div class="trending__info">
+                <div class="article__info trending__article--info">
+                  <p class="article__author">Race98</p>
+                  <p class="article__date">&nbsp;&#x2013;&nbsp;
+                    <time datetime="2025-07-18">18 June 2025</time>
+                  </p>
+                </div>
+                <a
+                  class="trending__link"
+                  href="/">
+                  <p class="trending__title">6-Year-Old Horse Dies at Belmont Park
+                    After Race Injury</p>
+                </a>
+                <p class="trending__description">NEW YORK—A 6-year-old horse died
+                  after being injured in a race at Belmont Park ahead of next week’s</p>
+              </div>
+            </li>
+            <li class="trending__list-item">
+              <img
+                class="trending__thumbnail"
+                src="../assets/trending_news/man_riding_bicycle-1x.jpg"
+                srcset="
+                ../assets/trending_news/man_riding_bicycle-1x.jpg 1x,
+                ../assets/trending_news/man_riding_bicycle-2x.jpg 2x
+                "
+                alt="Bicycle riding"
+                width="230"
+                height="150"
+                loading="lazy"
+              />
+              <div class="trending__info">
+                <div class="article__info trending__article--info">
+                  <p class="article__author">Jony.Ls</p>
+                  <p class="article__date">&nbsp;&#x2013;&nbsp;
+                    <time datetime="2025-07-18">18 June 2025</time>
+                  </p>
+                </div>
+                <a
+                  class="trending__link"
+                  href="/">
+                  <p class="trending__title">Savilia Blunk Embraces Longer Season with
+                    World Cup</p>
+                </a>
+                <p class="trending__description">Last year, Savilia Blunk took a more
+                  conservative approach to her first season as an Elite Class
+                  athlete, skipping some</p>
+              </div>
+            </li>
+            <li class="trending__list-item">
+              <img
+                class="trending__thumbnail"
+                src="../assets/trending_news/boxing_arena-1x.jpg"
+                srcset="
+                ../assets/trending_news/boxing_arena-1x.jpg 1x,
+                ../assets/trending_news/boxing_arena-2x.jpg 2x
+                "
+                alt="Empty boxing arena"
+                width="230"
+                height="150"
+                loading="lazy"
+              />
+              <div class="trending__info">
+                <div class="article__info trending__article--info">
+                  <p class="article__author">King.F</p>
+                  <p class="article__date">&nbsp;&#x2013;&nbsp;
+                    <time datetime="2025-07-18">18 June 2025</time>
+                  </p>
+                </div>
+                <a
+                  class="trending__link"
+                  href="/">
+                  <p class="trending__title">Ryan Garcia is fighting again, this time
+                    on social media</p>
+                </a>
+                <p class="trending__description">Boxing star Ryan Garcia and his
+                  promoter, Hall of Fame fighter Oscar De La Hoya,
+                  reignited their war of words via Twitter on</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="poster trending__poster">
+          <div class="poster__body trending__poster-body">
+            <a
+              class="poster__link-to-category"
+              href="/"
+            >
+              Cycling
+            </a>
+            <div class="poster__text trending__poster-text">
+              <div class="article__info poster__info trending__poster-info">
+                <p class="article__author">King.F</p>
+                <p class="article__date">&nbsp;&#x2013;&nbsp;
+                  <time datetime="2025-07-18">18 June 2025</time>
+                </p>
+              </div>
+              <a
+                class="poster__link"
+                href="/"
+              >
+                <p class="poster__title trending__poster-title">
+                  Divscover the memeber benefots of usa cycling!
+                </p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="specific">
+      <div class="specific__wrapper">
+        <h2 class="title visually-hidden">Specific News</h2>
+        <div class="poster specific__poster">
+          <div class="poster__body specific__poster-body">
+            <a
+              class="poster__link-to-category"
+              href="/"
+            >
+              Football
+            </a>
+            <div class="poster__text specific__poster-text">
+              <div class="article__info poster__info specific__poster-info">
+                <p class="article__author">Agence France-Presse</p>
+                <p class="article__date">&nbsp;&#x2013;&nbsp;
+                  <time datetime="2025-07-4">04 June 2025</time>
+                </p>
+              </div>
+              <a
+                class="poster__link"
+                href="/"
+              >
+                <p class="poster__title specific__poster-title">
+                  Lionel Messi Leaving Ligue 1 Team Paris Saint-Germain,
+                  Club Confirms
+                </p>
+              </a>
+              <p class="poster__description specific__poster-description">
+                The EuroLeague Finals Top Scorer is the individual award for
+                the player that gained the highest points in the EuroLeague Finals
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="specific__pagination-wrapper">
+          <div class="pagination">
+            <button
+              class="pagination__left-button pagination__btn"
+              type="button"
+            >
+              <p class="pagination__button-inner"></p>
+            </button>
+            <ul class="pagination__page-list">
+              <li class="pagination__page-list-item ">
+                <button
+                  class="pagination__page-link is_pagination_active"
+                  type="button"
+                >
+                  <p class="pagination__page-link-inner"></p>
+                </button>
+              </li>
+              <li class="pagination__page-list-item">
+                <button
+                  class="pagination__page-link"
+                  type="button"
+                >
+                  <p class="pagination__page-link-inner"></p>
+                </button>
+              </li>
+              <li class="pagination__page-list-item">
+                <button
+                  class="pagination__page-link"
+                  type="button"
+                >
+                  <p class="pagination__page-link-inner"></p>
+                </button>
+              </li>
+              <li class="pagination__page-list-item">
+                <button
+                  class="pagination__page-link"
+                  type="button"
+                >
+                  <p class="pagination__page-link-inner"></p>
+                </button>
+              </li>
+            </ul>
+            <button
+              class="pagination__right-button pagination__btn is_pagination_arr_active"
+              type="button"
+            >
+              <p class="pagination__button-inner"></p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="other">
+      <h2 class="visually-hidden">Other News</h2>
+      <div class="other__wrapper">
+        <div class="recent">
+          <p class="title">Recent News</p>
+          <div class="recent__container">
+            <div class="poster recent__poster">
+              <div class="poster__body recent__poster-body">
+                <div class="poster__text recent__poster-text">
+                  <div class="article__info poster__info recent__poster-info">
+                    <p class="article__text poster__info-text">
+                      Day 5 Highlights
+                    </p>
+                  </div>
+                  <a
+                    class="poster__link"
+                    href="/"
+                  >
+                    <p class="poster__title recent__poster-title">
+                      Baku 2023 World Taekwondo Championships
+                    </p>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="recent__table">
+              <ul class="recent__list">
+                <li class="recent__list-item">
+                  <img
+                    class="recent__thumbnail"
+                    src="../assets/other/taekwondo_championships.png"
+                    alt="Bicycle riding"
+                    width="70"
+                    height="70"
+                    loading="lazy"
+                  />
+                  <div class="recent_article-text">
+                    <div class="article__info recent__article-info">
+                      <p class="article__author">#Pollar. 87</p>
+                      <p class="article__date">&nbsp;&#x2013;&nbsp;
+                        <time datetime="2025-07-12">12 July 2025</time>
+                      </p>
+                    </div>
+                    <a
+                      class="recent__link"
+                      href="/">
+                      <p class="recent__title">Baku 2023 Taekwondo Championships</p>
+                    </a>
+                  </div>
+                </li>
+                <li class="recent__list-item">
+                  <img
+                    class="recent__thumbnail"
+                    src="../assets/other/golf_championship.png"
+                    alt="Bicycle riding"
+                    width="70"
+                    height="70"
+                    loading="lazy"
+                  />
+                  <div class="recent_article-text">
+                    <div class="article__info recent__article-info">
+                      <p class="article__author">#Goft. Toni</p>
+                      <p class="article__date">&nbsp;&#x2013;&nbsp;
+                        <time datetime="2025-07-20">20 July 2025</time>
+                      </p>
+                    </div>
+                    <a
+                      class="recent__link"
+                      href="/">
+                      <p class="recent__title">Open Championship Royal Liverpool Golf</p>
+                    </a>
+                  </div>
+                </li>
+                <li class="recent__list-item">
+                  <img
+                    class="recent__thumbnail"
+                    src="../assets/other/tour_of_england.png"
+                    alt="Bicycle riding"
+                    width="70"
+                    height="70"
+                    loading="lazy"
+                  />
+                  <div class="recent_article-text">
+                    <div class="article__info recent__article-info">
+                      <p class="article__author">#Cricket. Toni</p>
+                      <p class="article__date">&nbsp;&#x2013;&nbsp;
+                        <time datetime="2025-07-27">27 July 2025</time>
+                      </p>
+                    </div>
+                    <a
+                      class="recent__link"
+                      href="/">
+                      <p class="recent__title">Ireland Tour of England Test 2023</p>
+                    </a>
+                  </div>
+                </li>
+              </ul>
+              <a
+                href="/"
+                class="recent__table-link"
+              >
+                <p class="recent__table-link-text">More</p>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="clubs">
+          <p class="title">Clubs Ranking</p>
+          <table class="clubs__table">
+            <caption class="visually-hidden">Clubs Ranking</caption>
+            <thead class="clubs__table-head">
+              <tr class="clubs__table-row">
+                <th class="clubs__table-header clubs__table-head-caption">Club</th>
+                <th class="clubs__table-header">GP</th>
+                <th class="clubs__table-header">W</th>
+                <th class="clubs__table-header">D</th>
+                <th class="clubs__table-header">L</th>
+                <th class="clubs__table-header">F</th>
+                <th class="clubs__table-header">A</th>
+                <th class="clubs__table-header">GD</th>
+              </tr>
+            </thead>
+            <tbody class="clubs__table-body">
+              <tr class="clubs__table-row">
+                <td class="clubs__table-name">
+                  <img
+                    class="clubs__table-name-icon"
+                    src="../assets/other/clubs_icon/Manchester_City.png"
+                    alt="club icon"
+                    width="24"
+                    height="24"
+                    loading="lazy"
+                  />
+                  Manchester City
+                </td>
+                <td class="clubs__table-score">38</td>
+                <td class="clubs__table-score">29</td>
+                <td class="clubs__table-score">6</td>
+                <td class="clubs__table-score">3</td>
+                <td class="clubs__table-score">99</td>
+                <td class="clubs__table-score">26</td>
+                <td class="clubs__table-score">73</td>
+              </tr>
+              <tr class="clubs__table-row">
+                <td class="clubs__table-name">
+                  <img
+                    class="clubs__table-name-icon"
+                    src="../assets/other/clubs_icon/Liverpool.png"
+                    alt="club icon"
+                    width="24"
+                    height="24"
+                    loading="lazy"
+                  />
+                  Liverpool
+                </td>
+                <td class="clubs__table-score">38</td>
+                <td class="clubs__table-score">28</td>
+                <td class="clubs__table-score">8</td>
+                <td class="clubs__table-score">2</td>
+                <td class="clubs__table-score">94</td>
+                <td class="clubs__table-score">26</td>
+                <td class="clubs__table-score">68</td>
+              </tr>
+              <tr class="clubs__table-row">
+                <td class="clubs__table-name">
+                  <img
+                    class="clubs__table-name-icon"
+                    src="../assets/other/clubs_icon/Chelsea.png"
+                    alt="club icon"
+                    width="24"
+                    height="24"
+                    loading="lazy"
+                  />
+                  Chelsea
+                </td>
+                <td class="clubs__table-score">38</td>
+                <td class="clubs__table-score">21</td>
+                <td class="clubs__table-score">11</td>
+                <td class="clubs__table-score">6</td>
+                <td class="clubs__table-score">76</td>
+                <td class="clubs__table-score">33</td>
+                <td class="clubs__table-score">43</td>
+              </tr>
+              <tr class="clubs__table-row">
+                <td class="clubs__table-name">
+                  <img
+                    class="clubs__table-name-icon"
+                    src="../assets/other/clubs_icon/Tottenham_Hotspur.png"
+                    alt="club icon"
+                    width="24"
+                    height="24"
+                    loading="lazy"
+                  />
+                  Tottenham Hotspur
+                </td>
+                <td class="clubs__table-score">38</td>
+                <td class="clubs__table-score">22</td>
+                <td class="clubs__table-score">5</td>
+                <td class="clubs__table-score">11</td>
+                <td class="clubs__table-score">69</td>
+                <td class="clubs__table-score">40</td>
+                <td class="clubs__table-score">29</td>
+              </tr>
+              <tr class="clubs__table-row">
+                <td class="clubs__table-name">
+                  <img
+                    class="clubs__table-name-icon"
+                    src="../assets/other/clubs_icon/Arsenal.png"
+                    alt="club icon"
+                    width="24"
+                    height="24"
+                    loading="lazy"
+                  />
+                  Arsenal
+                </td>
+                <td class="clubs__table-score">38</td>
+                <td class="clubs__table-score">22</td>
+                <td class="clubs__table-score">3</td>
+                <td class="clubs__table-score">13</td>
+                <td class="clubs__table-score">61</td>
+                <td class="clubs__table-score">48</td>
+                <td class="clubs__table-score">13</td>
+              </tr>
+              <tr class="clubs__table-row">
+                <td class="clubs__table-name">
+                  <img
+                    class="clubs__table-name-icon"
+                    src="../assets/other/clubs_icon/Manchester_United.png"
+                    alt="club icon"
+                    width="24"
+                    height="24"
+                    loading="lazy"
+                  />
+                  Manchester United
+                </td>
+                <td class="clubs__table-score">38</td>
+                <td class="clubs__table-score">16</td>
+                <td class="clubs__table-score">10</td>
+                <td class="clubs__table-score">12</td>
+                <td class="clubs__table-score">57</td>
+                <td class="clubs__table-score">57</td>
+                <td class="clubs__table-score">0</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="sports">
+      <h2 class="visually-hidden">Sports Article</h2>
+      <div class="sports__wrapper">
+        <p class="title sports__caption">Sports Article</p>
+        <ul class="sports__list">
+          <li class="sports__list-item">
+            <div class="poster sports__poster sports__poster--1">
+              <div class="poster__body sports__poster-body">
+                <a
+                  class="poster__link-to-category sports__link"
+                  href="/"
+                >
+                  Basketball
+                </a>
+              </div>
+            </div>
+            <div class="sports__text">
+              <div class="sports__author-body">
+                <img
+                  class="sports__author-picture"
+                  src="../assets/sports/pfp1.png"
+                  alt="avatar"
+                >
+                <p class="sport__author-name">Jake Will.</p>
+              </div>
+              <div class="sports__info">
+                <p class="sports__date">
+                  <time datetime="2025-07-04">04 June 2025</time>
+                </p>
+                <p class="sports__title">
+                  5 Exercises Basketball Players Should Be Using To Develop Strength
+                </p>
+                <p class="sports__description">
+                  This article was written by Jake Willhoite from Healthlisted.com
+                  Strength in basketball isn’t all about a massive body mass or
+                  ripped muscles.
+                </p>
+              </div>
+            </div>
+          </li>
+          <li class="sports__list-item">
+            <div class="poster sports__poster sports__poster--2">
+              <div class="poster__body sports__poster-body">
+                <a
+                  class="poster__link-to-category sports__link"
+                  href="/"
+                >
+                  Hockey
+                </a>
+              </div>
+            </div>
+            <div class="sports__text">
+              <div class="sports__author-body">
+                <img
+                  class="sports__author-picture"
+                  src="../assets/sports/pfp2.png"
+                  alt="avatar"
+                >
+                <p class="sport__author-name">Foxi.zacon</p>
+              </div>
+              <div class="sports__info">
+                <p class="sports__date">
+                  <time datetime="2025-07-03">03 June 2025</time>
+                </p>
+                <p class="sports__title">
+                  Golden Knights out to fulfill owner's quest to win Stanley Cup in 6th year
+                </p>
+                <p class="sports__description">
+                  The Vegas Golden Knights will play the Florida Panthers in
+                  the Stanley Cup Final beginning Saturday.
+                </p>
+              </div>
+            </div>
+          </li>
+          <li class="sports__list-item">
+            <div class="poster sports__poster sports__poster--3">
+              <div class="poster__body sports__poster-body">
+                <a
+                  class="poster__link-to-category sports__link"
+                  href="/"
+                >
+                  Badminton
+                </a>
+              </div>
+            </div>
+            <div class="sports__text">
+              <div class="sports__author-body">
+                <img
+                  class="sports__author-picture"
+                  src="../assets/sports/pfp3.png"
+                  alt="avatar"
+                >
+                <p class="sport__author-name">Bong Lozada.</p>
+              </div>
+              <div class="sports__info">
+                <p class="sports__date">
+                  <time datetime="2025-07-01">01 June 2025</time>
+                </p>
+                <p class="sports__title">
+                  ‘Outdoor’ Badminton Gets Support From Local Federation
+                </p>
+                <p class="sports__description">
+                  The Badminton World Federation is developing Air Badminton
+                  and the country’s governing body, Philippine Badminton Association.
+                </p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__wrapper">
+      <div class="footer__subscription">
+        <div class="footer__text-container">
+          <p class="footer__title gradient">
+            Newsletter <br> Subscription
+          </p>
+          <form class="footer__input-body" action="" method="get">
+            <input
+              class="footer__input"
+              id=""
+              name="user_email"
+              type="email"
+              placeholder="Enter your email address"
+              required
+            />
+            <button
+              title="Subscribe to our newsletter"
+              class="footer__button"
+              type="commit"
+            >
+            </button>
+          </form>
+        </div>
+        <div class="footer__objects-container">
+          <img
+            class="footer__object-man"
+            src="../assets/objects/american-football-player-1x.png"
+            srcset="
+            ../assets/objects/american-football-player-1x.png 1x,
+            ../assets/objects/american-football-player-2x.png 2x,
+            ../assets/objects/american-football-player-4x.png 4x
+            "
+            alt="American football player"
+            width="520"
+            height="385"
+            loading="lazy"
+          />
+          <img
+            class="footer__object-steam"
+            src="../assets/objects/steam-1x.png"
+            alt="Steam behind player"
+            width="320"
+            height="250"
+            loading="lazy"
+          />
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__feedback">
+          <ul class="footer__list">
+            <li class="footer__list-item">
+              <a
+                class="footer__social-link"
+                href="/"
+              >
+                <img
+                  class="footer__social-picture"
+                  src="../assets/icons/facebook.svg"
+                  alt=""
+                  width="20"
+                  height="35"
+                  loading="lazy"
+                />
+              </a>
+            </li>
+            <li class="footer__list-item">
+              <a
+                class="footer__social-link"
+                href="/"
+              >
+                <img
+                  class="footer__social-picture"
+                  src="../assets/icons/instagram.svg"
+                  alt=""
+                  width="28"
+                  height="28"
+                  loading="lazy"
+                />
+              </a>
+            </li>
+            <li class="footer__list-item">
+              <a
+                class="footer__social-link"
+                href="/"
+              >
+                <img
+                  class="footer__social-picture"
+                  src="../assets/icons/twitter.svg"
+                  alt=""
+                  width="28"
+                  height="28"
+                  loading="lazy"
+                />
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__navigation">
+          <div class="pagination">
+            <button
+              class="pagination__left-button pagination__btn"
+              type="button"
+            >
+              <p class="pagination__button-inner"></p>
+            </button>
+            <ul class="pagination__page-list pagination__btn-footer">
+              <li class="pagination__page-list-item ">
+                <button
+                  class="pagination__page-link is_pagination_active"
+                  type="button"
+                >
+                  <p class="pagination__page-link-inner"></p>
+                </button>
+              </li>
+              <li class="pagination__page-list-item">
+                <button
+                  class="pagination__page-link"
+                  type="button"
+                >
+                  <p class="pagination__page-link-inner"></p>
+                </button>
+              </li>
+              <li class="pagination__page-list-item">
+                <button
+                  class="pagination__page-link"
+                  type="button"
+                >
+                  <p class="pagination__page-link-inner"></p>
+                </button>
+              </li>
+              <li class="pagination__page-list-item">
+                <button
+                  class="pagination__page-link"
+                  type="button"
+                >
+                  <p class="pagination__page-link-inner"></p>
+                </button>
+              </li>
+            </ul>
+            <button
+              class="pagination__right-button pagination__btn
+                is_pagination_arr_active"
+              type="button"
+            >
+              <p class="pagination__button-inner"></p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

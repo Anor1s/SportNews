@@ -1,0 +1,264 @@
+.banner {
+    display: flex;
+    height: 680px;
+    margin-inline: 30px ;
+}
+
+/* Main banner */
+.banner__new {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 680px;
+    width: 100%;
+}
+
+.banner__new-wrapper {
+    position: relative;
+}
+
+.banner__img-ball {
+    position: absolute;
+    left: -530px;
+    top: -260px;
+
+    width: 540px;
+    height: 540px;
+    z-index: 1;
+    filter: grayscale(100%);
+    opacity: 0.08;
+}
+
+.banner__img-player {
+    position: absolute;
+    left: -220px;
+    top: -200px;
+
+    width: 720px;
+    height: 580px;
+    z-index: 3;
+}
+
+.banner__title {
+    position: absolute;
+    top: -145px;
+    left: -400px;
+
+    z-index: 2;
+    width: 600px;
+    font-size: 5rem;
+}
+
+.banner__info {
+    position: relative;
+    left: 210px;
+    bottom: -270px;
+
+    height: 161px;
+    width: 365px;
+    z-index: 2;
+}
+
+.banner__info-text {
+    color: var(--color-text-primary-dark);
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 1.125rem;
+    line-height: 1.4;
+    margin-bottom: 24px;
+}
+
+.banner__link {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+
+    height: 60px;
+    padding: 12px 32px;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    line-height: 1.9;
+    color: var(--color-text-primary-light);
+    background-color: var(--color-text-primary-dark);
+    border-radius: var(--border-radius);
+}
+/* /Main banner */
+
+/* Right side of banner (Today section)*/
+.today {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 270px;
+    gap: 40px;
+    background-color: var(--color-body);
+    z-index: 4;
+}
+
+.today__title {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 1.25rem;
+    color: var(--color-tex-secondary-light);
+
+    transition: color var(--transition-duration, 0.3s) ease;
+}
+
+
+.today__link {
+    padding: 4px 16px;
+    background-color: var(--color-text-primary-light);
+    border-radius: var(--border-radius-sm);
+}
+
+.today__link:hover .today__title {;
+    color: var(--color-text-primary-dark);
+}
+
+.today__card {
+    position: relative;
+    display: inline-block;
+}
+
+.today__card-img {
+    display: block;
+}
+
+.today__card-overlay::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 230px;
+    background: linear-gradient(to bottom,
+    rgb(255 255 255 / 0.1) 60%,
+    rgb(242 242 242 / 1) 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.today__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+
+    margin-inline: 20px ;
+    flex-wrap: wrap;
+    margin-top: -65px;
+    z-index: 2;
+}
+
+.today__card-title {
+    font-family: "Sequel Sans", sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.23;
+}
+/* /Right side of banner (Today section)*/
+
+/*@media (min-width: 131rem) { !* 2100px *!*/
+/*    .banner__new {*/
+/*        margin-left: 22%;*/
+/*    }*/
+
+
+/*    !*.banner__info {*!*/
+/*    !*    margin-left: 32%;*!*/
+/*    !*}*!*/
+
+
+/*    .today {*/
+/*        padding-right: 20%;*/
+/*    }*/
+/*}*/
+
+@media (max-width: 80rem) { /* 1280px */
+    .banner__img-ball {
+        left: -230px;
+        top: -260px;
+
+        width: 360px;
+        height: 360px;
+    }
+
+    .banner__img-player {
+        left: -220px;
+        top: -50px;
+
+        width: 500px;
+        height: 400px;
+    }
+
+    .banner__info {
+        left: auto;
+        bottom: -320px;
+
+        height: 161px;
+        width: 365px;
+    }
+
+    .banner__title {
+        font-size: 3rem;
+        width: 300px;
+        height: auto;
+        line-height: 1;
+
+        top: -180px;
+        left: -150px;
+    }
+
+}
+
+@media (max-width: 48rem) { /* 768px */
+
+    .banner {
+        display: block;
+        height: auto;
+    }
+
+    .banner__info {
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .banner__link {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .today {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 100px;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .today__link.button {
+        width: 230px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 30rem) { /* 480px */
+    .banner__info {
+        width: 300px;
+    }
+
+    .banner__info-text {
+        font-size: 0.875rem;
+    }
+
+    .banner__link {
+        padding: 3px 8px;
+    }
+}
+

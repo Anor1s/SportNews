@@ -1,0 +1,147 @@
+.category {
+    margin-top: 100px;
+}
+
+.category__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 270px);
+    column-gap: clamp(25px, 2.5vw, 50px);
+    row-gap: clamp(25px, 2.5vw, 50px);
+
+    justify-content: center;
+    min-width: min-content;
+    margin: 0;
+}
+
+.category__link {
+    display: inline-block;
+}
+
+.category__link:hover {
+    opacity: 1;
+    transform: translateY(-15px);
+}
+
+
+.category__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    /*width: 270px;*/
+    height: 425px;
+    gap: 30px;
+}
+
+.first__item::before {
+    content: "Category";
+    position: absolute;
+
+    font-family: "Sequel Sans", sans-serif;
+    font-size: 1.75rem;
+    font-weight: 600;
+    line-height: 38px;
+    color: var(--color-text-primary-dark);
+    top: 820px;
+}
+
+.category__list-item:nth-child(even) .category__card {
+    flex-direction: column-reverse;
+}
+
+.category__title {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;
+    text-wrap: wrap;
+
+    line-height: 39px;
+}
+
+.category__title::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--color-background-darker);
+    border-radius: var(--border-radius);
+    z-index: -1;
+}
+
+.category__img {
+    width: 100%;
+    /*width: 270px;*/
+    height: auto;
+
+    margin-top: auto;
+}
+
+.category__img-overlay {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.category__img-overlay::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    background: center/contain no-repeat;
+    background-image: url("../assets/category/ping-pong-1x.jpg");
+    background-image: -webkit-image-set(
+        url("../assets/category/ping-pong-1x.jpg") 1x,
+        url("../assets/category/ping-pong-2x.jpg") 2x,
+        url("../assets/category/ping-pong-4x.jpg") 4x
+    );
+    background-image: image-set(
+        url("../assets/category/ping-pong-1x.jpg") 1x,
+        url("../assets/category/ping-pong-2x.jpg") 2x,
+        url("../assets/category/ping-pong-4x.jpg") 4x
+    );
+    z-index: 2;
+}
+
+.category__title {
+    font-size: 2.25rem;
+}
+
+@media (max-width: 80rem) { /* 1280px */
+    .category {
+        margin-top: 130px;
+    }
+
+    .first__item::before {
+        top: 850px;
+    }
+}
+
+@media (max-width: 48rem) {  /* 768px */
+    .first__item::before {
+        top: 1480px;
+    }
+}
+
+@media (max-width: 41.25rem) {  /* 650px */
+    .first__item::before {
+        left: 100px;
+    }
+
+
+    .category__title {
+        padding-block: 20px;
+        font-size: 1.75rem;
+    }
+}

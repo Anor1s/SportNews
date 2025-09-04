@@ -1,0 +1,86 @@
+:root {
+    --color-text-primary-light: #E1E8F0;
+    --color-tex-secondary-light: #B8C2CE;
+
+    --color-text-primary-dark: #262626;
+    --color-text-secondary-dark: #696868;
+
+    --color-white: #FFFFFF;
+    --color-grey: #BAB8B8;
+    --color-background-darker: #EBEEF3;
+
+    --color-table-border: #D2D2D2;
+    --color-body: #F5F5F5;
+
+    --opacity: 60%;
+
+    --font-primary: 'DM Sans', sans-serif;
+    --font-secondary: 'Sequel Sans', sans-serif;
+
+    --font-size-header: 0.9375rem;
+
+    --border-radius: 6px;
+    --border-radius-sm: 3px;
+
+    --transition-duration: 0.15s;
+
+    --linear-gradient: linear-gradient(to bottom, #262626, #B8C2CE);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition:
+        opacity var(--transition-duration, 0.3s) ease,
+        color var(--transition-duration, 0.3s) ease,
+        background-color var(--transition-duration, 0.3s) ease,
+        transform var(--transition-duration, 0.3s) ease;
+}
+
+h1, h2, h3, h4, h5, h6, a, p {
+    margin: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-body);
+}
+
+button {
+    border: none;
+    color: var(--color-white);
+    border-radius: var(--border-radius-sm);
+    transition:
+        opacity var(--transition-duration, 0.3s) ease,
+        color var(--transition-duration, 0.3s) ease,
+        background-color var(--transition-duration, 0.3s) ease;
+}
+
+a:hover,
+button:hover {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+img, section {
+    border-radius: var(--border-radius);
+}
+
+main {
+    padding-top: 30px;
+}
+
+main section:not(.banner),
+footer {
+    margin-inline: clamp(20px, 7vw, 135px);;
+}
+
+section, footer {
+    margin-top: 60px;
+}
+

@@ -1,0 +1,182 @@
+.sports {
+    display: flex;
+    justify-content: center;
+}
+
+.sports__wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 91.25rem;
+}
+
+.sports__caption {
+    align-self: start;
+}
+
+.sports__poster {
+    width: auto;
+}
+
+.sports__list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    /*width: 100%;*/
+    /*width: 370px;*/
+    gap: 40px;
+}
+
+.sports__list-item {
+    display: flex;
+    flex-direction: column;
+    min-width: 370px;
+    max-width: calc( (100% / 3) - 40px );
+    gap: 20px;
+    border-bottom: 1px solid lightgray;
+}
+
+.sports__poster {
+    width: 100%;
+    height: 300px;
+}
+
+.sports__poster-body {
+    padding: 20px;
+    flex-direction: row;
+    justify-content: end;
+}
+
+.sports__link {
+    font-size: 0.875rem;
+    padding: 4px 10px;
+    border-radius: var(--border-radius);
+}
+
+.sports__poster--1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: var(--border-radius);
+    background: center/cover no-repeat;
+    background-image: url("../assets/sports/basketball-equipment-4x.png");
+    background-image: -webkit-image-set(
+        url("../assets/sports/basketball-equipment-1x.png") 1x,
+        url("../assets/sports/basketball-equipment-2x.png") 2x,
+        url("../assets/sports/basketball-equipment-4x.png") 4x
+    );
+    background-image: image-set(
+        url("../assets/sports/basketball-equipment-1x.png") 1x,
+        url("../assets/sports/basketball-equipment-2x.png") 2x,
+        url("../assets/sports/basketball-equipment-4x.png") 4x
+    );
+    z-index: 0;
+}
+
+.sports__poster--2::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: var(--border-radius);
+    background: center/cover no-repeat;
+    background-image: url("../assets/sports/hockey-players-4x.png");
+    background-image: -webkit-image-set(
+        url("../assets/sports/hockey-players-1x.png") 1x,
+        url("../assets/sports/hockey-players-2x.png") 2x,
+        url("../assets/sports/hockey-players-4x.png") 4x
+    );
+    background-image: image-set(
+        url("../assets/sports/hockey-players-1x.png") 1x,
+        url("../assets/sports/hockey-players-2x.png") 2x,
+        url("../assets/sports/hockey-players-4x.png") 4x
+    );
+    z-index: 0;
+}
+
+.sports__poster--3::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: var(--border-radius);
+    background: center/cover no-repeat;
+    background-image: url("../assets/sports/badminton-racquet-4x.png");
+    background-image: -webkit-image-set(
+        url("../assets/sports/badminton-racquet-1x.png") 1x,
+        url("../assets/sports/badminton-racquet-2x.png") 2x,
+        url("../assets/sports/badminton-racquet-4x.png") 4x
+    );
+    background-image: image-set(
+        url("../assets/sports/badminton-racquet-1x.png") 1x,
+        url("../assets/sports/badminton-racquet-2x.png") 2x,
+        url("../assets/sports/badminton-racquet-4x.png") 4x
+    );
+    z-index: 0;
+}
+
+.sports__text > *,
+.sports__info > *:not(:last-child) {
+
+    margin-bottom: 16px;
+}
+
+.sports__author-body {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+}
+
+.sports__author-picture {
+    height: 45px;
+    aspect-ratio: 1;
+    border-radius: 100%;
+}
+
+.sport__author-name {
+    font-family: "Roboto", sans-serif;
+}
+
+.sports__date {
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-text-darker);
+    opacity: var(--opacity);
+}
+
+.sports__title {
+    font-family: "Sequel Sans", sans-serif;
+    font-size: 1.375rem;
+    font-weight: 600;
+    line-height: 29px;
+    word-spacing: -2px;
+    letter-spacing: -0.04em;
+    color: var(--color-text-darker);
+}
+
+.sports__description {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 124%;
+    color: var(--color-text-secondary-dark);
+}
+
+@media (max-width: 450px) {
+    .sports__list-item {
+        min-width: 280px;
+    }
+}

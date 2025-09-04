@@ -1,0 +1,312 @@
+.other {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 355px;
+}
+
+.other__wrapper {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    width: 100%;
+    max-width: 91.25rem;
+
+    gap: 30px;
+}
+
+.recent {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+}
+
+.recent__container {
+    display: flex;
+    flex-direction: row;
+
+    gap: 30px;
+}
+
+.recent__poster {
+    height: 300px;
+    width: 270px;
+}
+
+.recent__poster-body {
+    display: flex;
+    justify-content: end;
+    height: 300px;
+    width: 270px;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+.recent__poster::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: var(--border-radius);
+    background: center/cover no-repeat;
+    background-image: url("../assets/other/karate-fighters.jpg");
+    box-shadow: 0 5px 5px 0 var(--color-grey);
+    z-index: 0;
+}
+
+.recent__poster-text {
+    padding: 10px 15px;
+    position: relative;
+}
+
+.recent__poster-text::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    border-bottom-left-radius: var(--border-radius);
+    border-bottom-right-radius: var(--border-radius);
+    background-color: transparent;
+    background: center/cover no-repeat;
+    background-image: linear-gradient(
+        rgba(212, 175, 55, 0.6) 0%,
+        rgba(225, 190, 0, 0.8) 50%,
+        rgba(218, 165, 32, 0.5) 100%
+    );
+    backdrop-filter: blur(20px); /* Зменшено з 100px */
+    -webkit-backdrop-filter: blur(20px);
+    z-index: -1;
+}
+
+.recent__poster-info {
+    margin-bottom: 5px;
+}
+
+.poster__info-text {
+    font-size: 0.625rem;
+    color: var(--color-background-darker);
+}
+
+.recent__poster-title {
+    font-weight: 400;
+    font-size: 1rem;
+    text-transform: none;
+    color: var(--color-background-darker);
+
+    letter-spacing: 0;
+    word-spacing: 0;
+    max-width: 300px;
+    line-height: 124%;
+}
+
+.recent__list {
+    display: flex;
+    flex-direction: column;
+
+    padding: 14px;
+    gap: 14px;
+}
+
+.recent__list-item {
+    display: flex;
+    flex-direction: row;
+
+    gap: 14px;
+}
+
+.recent__table {
+    min-width: 270px;
+    height: 300px;
+    border-radius: var(--border-radius);
+    background-color: var(--color-background-darker);
+}
+
+.recent__list {
+    padding-bottom: 0;
+    margin: 0;
+    border-radius: var(--border-radius-sm);
+}
+
+.recent__list-item {
+    height: 70px;
+    min-width: 270px;
+}
+
+.recent_article-text {
+    margin-block: auto;
+    min-width: 170px;
+}
+
+.recent__article-info {
+    margin-bottom: 5px;
+}
+
+.recent__title {
+    font-family: "Sequal Sans", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--color-text-primary-dark);
+
+    line-height: 124%;
+}
+
+.recent__table-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-inline: auto;
+    margin-top: 5px;
+
+    width: 80px;
+    height: 28px;
+    color: var(--color-white);
+    background-color: var(--color-tex-secondary-light);
+    border-radius: var(--border-radius-sm);
+}
+
+.recent__table-link::after {
+    content: "\2192";
+    font-size: 1.2rem;
+
+    display: flex;
+    align-items: center;
+    margin-left: 5px;
+}
+
+.recent__table-link-text {
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 1%;
+}
+
+
+.clubs {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+}
+
+.clubs__table {
+    padding-block: 18px;
+    background-color: var(--color-background-darker);
+    border-radius: var(--border-radius);
+
+    font-family: "Sequal Sans", sans-serif;
+    border-spacing: 0;
+
+    /*border-collapse: collapse;*/
+    counter-reset: club-number;
+}
+
+.clubs__table-head {
+    counter-set: club-number;
+    position: relative;
+}
+
+.clubs__table-head::after {
+    content: "";
+    display: block;
+    height: 10px;
+}
+
+.clubs__table-head-caption {
+    margin-left: 20px;
+}
+
+.clubs__table-row td {
+    color: var(--color-text-primary-dark);
+    padding: 7px 10px;
+    border-bottom: 1px solid var(--color-table-border);
+}
+
+.clubs__table-header:first-child {
+    display: flex;
+    padding-left: 10px;
+}
+
+.clubs__table-score {
+    text-align: center;
+}
+
+.clubs__table-name::before {
+    counter-increment: club-number;
+    content: counter(club-number);
+
+    font-size: 0.8125rem;
+    font-weight: 700;
+    margin-left: 20px;
+}
+
+.clubs__table-name-icon {
+    border-radius: 0;
+}
+
+.clubs__table-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 0.8125rem;
+    font-weight: 700;
+    padding-left: 30px;
+}
+
+.clubs__table-row:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 75rem) {  /* 1200px */
+    .other__wrapper {
+        flex-direction: column;
+    }
+
+    .other {
+        height: auto;
+    }
+
+    .recent__table {
+        width: 100%;
+    }
+}
+
+@media (max-width: 41.25rem) {
+    .recent__container {
+        flex-direction: column;
+    }
+
+    .recent__poster {
+        width: 100%;
+    }
+
+    .recent__poster-body {
+        width: 100%;
+    }
+}
+
+@media (max-width: 31.25rem) {
+    .clubs__table {
+        font-size: 0.875rem;
+    }
+
+    .clubs__table-row td {
+        padding: 7px 3px;
+    }
+
+    .clubs__table-head-caption {
+        margin-left: 0;
+    }
+
+    .clubs__table-name::before {
+        margin-left: 10px;
+    }
+}

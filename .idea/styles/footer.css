@@ -1,0 +1,248 @@
+.footer {
+    display: flex;
+    justify-content: center;
+}
+
+.footer__wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 605px;
+    width: 100%;
+    gap: 40px;
+    max-width: 91.25rem;
+}
+
+.footer__subscription {
+    display: flex;
+    width: 100%;
+
+    height: 385px;
+    background-color: var(--color-background-darker);
+    border-radius: var(--border-radius);
+}
+
+.footer__text-container {
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    width: 100%;
+
+
+    margin: 70px 0 0 70px;
+
+}
+
+.footer__title {
+    font-size: 3.75rem;
+    line-height: 60px;
+    margin-bottom: 40px;
+
+    z-index: 1;
+}
+
+.footer__input-body {
+    z-index: 1;
+    display: flex;
+
+    flex-direction: row;
+    width: clamp(350px, 45%, 600px);
+    background-color: transparent;
+}
+
+.footer__input {
+    height: 60px;
+    box-sizing: border-box;
+    width: 100%;
+    padding-left: 20px;
+
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 1.3125rem;
+    line-height: 28px;
+    color: var(--color-text-darker);
+
+    border-width: 1px;
+    border-style: solid;
+    border-color: var(--color-text-primary-dark);
+    border-radius: var(--border-radius) 0 0 var(--border-radius);
+    background-color: var(--color-background-darker);
+}
+
+.footer__input::placeholder {
+    opacity: var(--opacity);
+}
+
+.footer__button::before {
+    content: "↗";
+}
+
+
+.footer__button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 60px;
+    width: 88px;
+    line-height: 30px;
+    padding: 0;
+
+    border: none;
+    font-size: 3rem;
+    margin-left: -2px;
+
+    border-width: 1px;
+    border-color: var(--color-text-primary-dark);
+    border-radius: 0 var(--border-radius) var(--border-radius) 0;
+    background-color: var(--color-text-primary-dark);
+    z-index: 2;
+    box-sizing: border-box;
+}
+
+.footer__objects-container {
+    height: 385px;
+    width: 520px;
+    margin-top: auto;
+    margin-left: calc(100% - 620px);
+
+    z-index: 0;
+}
+
+.footer__object-man {
+    height: 385px;
+    width: 520px;
+    z-index: 1;
+}
+
+.footer__object-steam {
+    position: relative;
+    height: 250px;
+    width: 320px;
+    top: -390px;
+
+    z-index: -1;
+}
+
+
+.footer__bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 60px;
+}
+
+.footer__list {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0;
+    height: 100%;
+
+    gap: 20px;
+}
+
+.footer__list-item {
+    height: 50px;
+    width: 50px;
+    background-color: var(--color-text-primary-dark);
+    border-radius: 4px;
+}
+
+.footer__social-link {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+@media (max-width: 800px) {
+    .footer__title {
+        font-size: 3rem;
+        line-height: 1;
+    }
+
+    .footer__text-container {
+        margin-top: 90px;
+    }
+
+    .footer__objects-container {
+        height: 305px;
+        width: 390px;
+        margin-top: auto;
+        margin-left: auto;
+        overflow: hidden;
+    }
+
+    .footer__object-man {
+
+        height: 305px;
+        width: 390px;
+        z-index: 1;
+        object-fit: cover;
+    }
+
+    .footer__object-steam {
+        position: relative;
+        height: 188px;
+        width: 240px;
+        top: -305px;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 850px) {
+    .footer__bottom {
+        height: auto;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .footer .pagination__page-list {
+        margin: clamp(5px, 2.05vw,20px);
+    }
+
+    .footer .pagination__btn {
+        display: flex;
+        min-width: 50px;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer__text-container {
+        margin-top: 120px;
+        margin-left: 25px;
+    }
+
+    .footer__title {
+        font-size: 2rem;
+        line-height: 1;
+    }
+
+    .footer__input-body {
+        z-index: 1;
+        display: flex;
+
+        flex-direction: row;
+        width: clamp(250px, 45%, 600px);
+        background-color: transparent;
+    }
+
+    .footer__input {
+        height: 40px;
+
+        padding-left: 10px;
+        font-size: 1rem;
+    }
+
+    .footer__button {
+        height: 40px;
+        width: 60px;
+        line-height: 30px;
+        font-size: 1.5rem;
+    }
+}
+
